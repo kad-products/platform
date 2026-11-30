@@ -1,3 +1,9 @@
+## [1.22.3](https://github.com/kad-products/platform/compare/v1.22.2...v1.22.3) (2026-11-30)
+
+### Bug Fixes
+
+* optional deploy job lfs checkout ([9253244](https://github.com/kad-products/platform/commit/92532442a4a13b9f22a0598a8d4cb5bb98f0aca0))
+
 ## [1.22.2](https://github.com/kad-products/platform/compare/v1.22.1...v1.22.2) (2026-10-10)
 
 ### Bug Fixes

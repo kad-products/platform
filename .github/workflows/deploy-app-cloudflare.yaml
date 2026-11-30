@@ -7,6 +7,11 @@ on:
         description: 'Git tag to deploy (e.g. v1.2.3)'
         required: true
         type: string
+      lfs:
+        description: 'Whether to fetch Git LFS files during checkout (enable if deployment assets are LFS-tracked)'
+        required: false
+        type: boolean
+        default: false
 
 jobs:
   deploy-integration:
@@ -22,6 +27,7 @@ jobs:
         with:
           ref: ${{ inputs.tag }}
           persist-credentials: false
+          lfs: ${{ inputs.lfs }}
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v6
@@ -60,6 +66,7 @@ jobs:
         with:
           ref: ${{ inputs.tag }}
           persist-credentials: false
+          lfs: ${{ inputs.lfs }}
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v6
@@ -98,6 +105,7 @@ jobs:
         with:
           ref: ${{ inputs.tag }}
           persist-credentials: false
+          lfs: ${{ inputs.lfs }}
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v6

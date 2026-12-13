@@ -1,3 +1,9 @@
+## [1.23.0](https://github.com/kad-products/platform/compare/v1.22.3...v1.23.0) (2026-12-13)
+
+### Features
+
+* add deploy pages workflow ([cb20892](https://github.com/kad-products/platform/commit/cb208927290d6e969e048545fc9d7ae8c7476230))
+
 ## [1.22.3](https://github.com/kad-products/platform/compare/v1.22.2...v1.22.3) (2026-11-30)
 
 ### Bug Fixes

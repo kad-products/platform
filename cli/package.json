@@ -1,6 +1,6 @@
 {
 	"name": "@kad-products/cli",
-	"version": "1.22.3",
+	"version": "1.23.0",
 	"files": [
 		"dist",
 		"README.md"

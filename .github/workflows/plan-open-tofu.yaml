@@ -4,19 +4,19 @@ on:
   workflow_call:
     inputs:
       app-name:
-        description: 'Application name (first segment of the state key)'
+        description: "Application name (first segment of the state key)"
         required: true
         type: string
       state-type:
-        description: 'State category (second segment of the state key, e.g. github-config, app-deployment)'
+        description: "State category (second segment of the state key, e.g. github-config, app-deployment)"
         required: true
         type: string
       state-name:
-        description: 'Specific instance within the category (third segment of the state key, e.g. setup, production)'
+        description: "Specific instance within the category (third segment of the state key, e.g. setup, production)"
         required: true
         type: string
       working-directory:
-        description: 'Path to the OpenTofu root configuration within the calling repo'
+        description: "Path to the OpenTofu root configuration within the calling repo"
         required: true
         type: string
 

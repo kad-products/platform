@@ -1,7 +1,7 @@
 name: Upgrade Dependencies
 
 on:
-  workflow_call:      
+  workflow_call:
 
 jobs:
   upgrade-dependencies:
@@ -25,4 +25,3 @@ jobs:
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           LOG_LEVEL: debug
           CI: "true"
-

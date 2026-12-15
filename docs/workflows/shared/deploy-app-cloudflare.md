@@ -2,11 +2,11 @@
 
 ## Check names
 
-| Job | Check name |
-|---|---|
+| Job         | Check name           |
+| ----------- | -------------------- |
 | Integration | `deploy-integration` |
-| Staging | `deploy-staging` |
-| Production | `deploy-production` |
+| Staging     | `deploy-staging`     |
+| Production  | `deploy-production`  |
 
 Deploys a Cloudflare application to three environments in sequence: integration, then staging, then production. Each stage uses its own GitHub Actions environment, which can be configured with approval gates.
 
@@ -14,15 +14,15 @@ Runs the repo's `deploy` script via pnpm, passing `CLOUDFLARE_ENV` and `VITE_APP
 
 ## Inputs
 
-| Input | Required | Description |
-|---|---|---|
-| `tag` | Yes | Git tag to deploy (e.g. `v1.2.3`) |
+| Input | Required | Description                       |
+| ----- | -------- | --------------------------------- |
+| `tag` | Yes      | Git tag to deploy (e.g. `v1.2.3`) |
 
 ## Secrets
 
-| Secret | Required from |
-|---|---|
-| `CLOUDFLARE_API_TOKEN` | GitHub Environments (`integration`, `staging`, `production`) |
+| Secret                  | Required from                                                |
+| ----------------------- | ------------------------------------------------------------ |
+| `CLOUDFLARE_API_TOKEN`  | GitHub Environments (`integration`, `staging`, `production`) |
 | `CLOUDFLARE_ACCOUNT_ID` | GitHub Environments (`integration`, `staging`, `production`) |
 
 ## Permissions

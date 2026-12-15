@@ -8,28 +8,28 @@ Package scripts follow a `<namespace>:<purpose>` pattern. The namespace groups s
 
 Scripts that CI workflows call directly. These are the contracts between the repo and the shared platform workflows — the workflow calls a well-known script name, and the repo defines what that means.
 
-| Script | Purpose |
-|---|---|
-| `ci:lint` | All lint, format, and type checks. Called by the `lint-code` workflow. |
-| `ci:tests` | Full test suite. Called by the `run-tests` workflow. |
+| Script     | Purpose                                                                |
+| ---------- | ---------------------------------------------------------------------- |
+| `ci:lint`  | All lint, format, and type checks. Called by the `lint-code` workflow. |
+| `ci:tests` | Full test suite. Called by the `run-tests` workflow.                   |
 
 ### `staged:<purpose>` — Pre-commit entrypoints
 
 Scripts invoked by husky hooks on staged files.
 
-| Script | Purpose |
-|---|---|
+| Script        | Purpose                                                              |
+| ------------- | -------------------------------------------------------------------- |
 | `staged:lint` | Runs lint-staged, applying auto-fixes to staged files before commit. |
 
 ### `<tool>:<action>` — Individual tool operations
 
 Direct invocations of specific tools. Used by the `ci:` and `staged:` scripts, and useful to run individually during development.
 
-| Pattern | Examples |
-|---|---|
-| `<tool>:check` | `biome:check`, `knip:check`, `prettier:check`, `types:check` |
-| `<tool>:fix` | `biome:fix`, `knip:fix`, `prettier:fix` |
-| `<tool>:<mode>` | `playwright:run`, `playwright:ui`, `playwright:update` |
+| Pattern         | Examples                                                     |
+| --------------- | ------------------------------------------------------------ |
+| `<tool>:check`  | `biome:check`, `knip:check`, `prettier:check`, `types:check` |
+| `<tool>:fix`    | `biome:fix`, `knip:fix`, `prettier:fix`                      |
+| `<tool>:<mode>` | `playwright:run`, `playwright:ui`, `playwright:update`       |
 
 ## Principles
 

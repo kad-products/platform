@@ -31,6 +31,8 @@
 		"includes": [
 			"**",
 			"!.claude",
+			"!CHANGELOG.md",
+			"!pnpm-workspace.yaml",
 			"!coverage",
 			"!**/.terraform",
 			"!**/node_modules",

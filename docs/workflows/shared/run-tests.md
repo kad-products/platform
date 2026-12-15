@@ -14,8 +14,8 @@ Uses `GITHUB_TOKEN` automatically for authenticating with GitHub Packages.
 
 ## Permissions
 
-| Permission | Level |
-|---|---|
+| Permission | Level  |
+| ---------- | ------ |
 | `contents` | `read` |
 | `packages` | `read` |
 

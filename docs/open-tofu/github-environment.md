@@ -22,9 +22,9 @@ Pin `ref` to a release tag in production to avoid unexpected changes.
 
 ## Variables
 
-| Variable | Type | Required | Description |
-|---|---|---|---|
-| `repo_name` | `string` | Yes | Repository slug the environment belongs to |
-| `environment_name` | `string` | Yes | Environment name — lowercase letters and hyphens only (e.g. `production`, `staging`) |
+| Variable           | Type     | Required | Description                                                                          |
+| ------------------ | -------- | -------- | ------------------------------------------------------------------------------------ |
+| `repo_name`        | `string` | Yes      | Repository slug the environment belongs to                                           |
+| `environment_name` | `string` | Yes      | Environment name — lowercase letters and hyphens only (e.g. `production`, `staging`) |
 
 `environment_name` rejects uppercase letters and numbers. Valid: `production`, `staging`, `integration`. Invalid: `Production`, `staging-1`.

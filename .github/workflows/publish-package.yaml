@@ -6,7 +6,7 @@ on:
       working-directory:
         type: string
         required: false
-        default: '.'
+        default: "."
 
 concurrency:
   group: publish
@@ -25,10 +25,10 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version-file: '.nvmrc'
-          cache: 'pnpm'
-          registry-url: 'https://npm.pkg.github.com'
-          scope: '@kad-products'
+          node-version-file: ".nvmrc"
+          cache: "pnpm"
+          registry-url: "https://npm.pkg.github.com"
+          scope: "@kad-products"
 
       - run: pnpm install
         working-directory: ${{ inputs.working-directory }}

@@ -5,11 +5,13 @@
 Every repo defines a `ci:tests` script that runs its full test suite. This is the contract that the shared `run-tests` workflow calls — the workflow doesn't know or care what testing tools are used, it just runs `pnpm ci:tests`.
 
 A repo with only Playwright component tests might have:
+
 ```json
 "ci:tests": "pnpm playwright:run"
 ```
 
 A repo with multiple test types chains them:
+
 ```json
 "ci:tests": "pnpm test:unit && pnpm playwright:run && pnpm playwright:e2e"
 ```
@@ -19,6 +21,7 @@ A repo with multiple test types chains them:
 [Playwright](https://playwright.dev/) is used for component and end-to-end tests.
 
 **Scripts:**
+
 - `playwright:run` — run all tests headlessly
 - `playwright:ui` — open the Playwright UI for interactive debugging
 - `playwright:update` — update snapshots (`--update-snapshots`)

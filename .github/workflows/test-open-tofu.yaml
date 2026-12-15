@@ -4,7 +4,7 @@ on:
   workflow_call:
     inputs:
       working-directory:
-        description: 'Path to the OpenTofu module to test'
+        description: "Path to the OpenTofu module to test"
         required: true
         type: string
 

@@ -1,3 +1,9 @@
+## [1.23.1](https://github.com/kad-products/platform/compare/v1.23.0...v1.23.1) (2026-12-15)
+
+### Bug Fixes
+
+* use action-provided token for host rules ([a3674a3](https://github.com/kad-products/platform/commit/a3674a3a04d25397ed8978c8d1f5cd624fc8bfdf))
+
 ## [1.23.0](https://github.com/kad-products/platform/compare/v1.22.3...v1.23.0) (2026-12-13)
 
 ### Features

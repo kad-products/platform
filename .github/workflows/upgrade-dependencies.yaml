@@ -15,7 +15,7 @@ jobs:
         env:
           RENOVATE_CI: true
           RENOVATE_GIT_AUTHOR: "Renovate Bot <renovate[bot]@users.noreply.github.com>"
-          RENOVATE_HOST_RULES: '[{"matchHost":"npm.pkg.github.com","hostType":"npm","token":"${{ secrets.KAD_GITHUB_TOKEN }}"}]'
+          RENOVATE_HOST_RULES: '[{"matchHost":"npm.pkg.github.com","hostType":"npm","token":"${{ secrets.GITHUB_TOKEN }}"}]'
           RENOVATE_ONBOARDING: "false"
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           LOG_LEVEL: debug

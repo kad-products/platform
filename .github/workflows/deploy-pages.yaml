@@ -10,7 +10,7 @@ on:
         type: string
         required: true
       lfs:
-        description: 'Whether to fetch Git LFS files during checkout (enable if deployment assets are LFS-tracked)'
+        description: "Whether to fetch Git LFS files during checkout (enable if deployment assets are LFS-tracked)"
         required: false
         type: boolean
         default: false
@@ -35,9 +35,9 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version-file: '.nvmrc'
-          cache: 'pnpm'
-          registry-url: 'https://npm.pkg.github.com'
+          node-version-file: ".nvmrc"
+          cache: "pnpm"
+          registry-url: "https://npm.pkg.github.com"
 
       - name: Install dependencies
         run: pnpm install

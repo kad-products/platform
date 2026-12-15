@@ -37,11 +37,13 @@ export default { extends: ['@commitlint/config-conventional'] };
 `release.config.js` exports different configurations for dry-run and CI contexts, detected by checking for `--dry-run` in `process.argv`.
 
 **Dry-run config** (used on PRs via `create-release-dry-run` workflow):
+
 - Sets `repositoryUrl` to the local git directory so semantic-release can analyze commits without network access
 - Sets `branches` to the current branch so it works on PRs (which check out detached merge commits, not `main`)
 - Runs only analysis plugins — no writes
 
 **CI config** (used on push to main via `create-release` workflow):
+
 - Sets `repositoryUrl` to the GitHub HTTPS URL
 - Runs the full plugin chain: analyze → generate notes → update changelog → bump package.json → commit → create GitHub release
 
@@ -49,16 +51,29 @@ export default { extends: ['@commitlint/config-conventional'] };
 
 ```js
 plugins: [
-  ['@semantic-release/commit-analyzer', { /* conventionalcommits preset */ }],
-  ['@semantic-release/release-notes-generator', { /* conventionalcommits preset */ }],
-  '@semantic-release/changelog',
-  '@semantic-release/npm',        // bumps package.json version; skips publish if private: true
-  ['@semantic-release/git', {
-    assets: ['package.json', 'CHANGELOG.md'],
-    message: 'chore(release): ${nextRelease.version}\n\n${nextRelease.notes}',
-  }],
-  '@semantic-release/github',     // creates GitHub release with changelog as body
-]
+	[
+		'@semantic-release/commit-analyzer',
+		{
+			/* conventionalcommits preset */
+		},
+	],
+	[
+		'@semantic-release/release-notes-generator',
+		{
+			/* conventionalcommits preset */
+		},
+	],
+	'@semantic-release/changelog',
+	'@semantic-release/npm', // bumps package.json version; skips publish if private: true
+	[
+		'@semantic-release/git',
+		{
+			assets: ['package.json', 'CHANGELOG.md'],
+			message: 'chore(release): ${nextRelease.version}\n\n${nextRelease.notes}',
+		},
+	],
+	'@semantic-release/github', // creates GitHub release with changelog as body
+];
 ```
 
 `@semantic-release/npm` is always included even for private packages — it handles the `package.json` version bump. Publishing is skipped automatically when `"private": true` is set.

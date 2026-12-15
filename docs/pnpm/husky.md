@@ -27,6 +27,7 @@ pnpm staged:lint
 Runs the full lint and test suite before pushing. Fails fast if checks don't pass, preventing broken code from reaching the remote.
 
 For repos with Git LFS:
+
 ```sh
 git lfs push origin HEAD
 pnpm ci:lint
@@ -34,6 +35,7 @@ pnpm ci:tests
 ```
 
 For repos without tests (e.g. the platform repo):
+
 ```sh
 pnpm ci:lint
 ```

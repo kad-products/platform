@@ -4,13 +4,13 @@ GitHub Packages requires authentication to install packages, even public ones. T
 
 ## Project `.npmrc`
 
-Commit this to the root of the repo. It scopes the `@kad-products` registry to GitHub Packages. 
+Commit this to the root of the repo. It scopes the `@kad-products` registry to GitHub Packages.
 
 ```
 @kad-products:registry=https://npm.pkg.github.com
 ```
 
-All other packages continue to resolve from the default npm registry.  And then run this command to tell `pnpm` where the token is stored.  Using variable expansion in `.npmrc` is not supported by `pnpm`.
+All other packages continue to resolve from the default npm registry. And then run this command to tell `pnpm` where the token is stored. Using variable expansion in `.npmrc` is not supported by `pnpm`.
 
 ```sh
 pnpm config set //npm.pkg.github.com/:_authToken "$NODE_AUTH_TOKEN"
@@ -33,9 +33,9 @@ export NODE_AUTH_TOKEN=YOUR_TOKEN
 ```yaml
 - uses: actions/setup-node@v7
   with:
-    node-version-file: '.nvmrc'
-    cache: 'pnpm'
-    registry-url: 'https://npm.pkg.github.com'
+    node-version-file: ".nvmrc"
+    cache: "pnpm"
+    registry-url: "https://npm.pkg.github.com"
 ```
 
 This will need to be added to the shared `create-release.yaml` workflow when a consuming repo first adds an `@kad-products` dependency.

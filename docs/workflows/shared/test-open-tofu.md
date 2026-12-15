@@ -4,9 +4,9 @@ Runs `tofu init` and `tofu test` against a single OpenTofu module directory.
 
 ## Inputs
 
-| Input | Required | Description |
-|---|---|---|
-| `working_directory` | Yes | Path to the OpenTofu module to test |
+| Input               | Required | Description                         |
+| ------------------- | -------- | ----------------------------------- |
+| `working_directory` | Yes      | Path to the OpenTofu module to test |
 
 ## Secrets
 
@@ -14,6 +14,6 @@ None.
 
 ## Permissions
 
-| Permission | Level |
-|---|---|
+| Permission | Level  |
+| ---------- | ------ |
 | `contents` | `read` |

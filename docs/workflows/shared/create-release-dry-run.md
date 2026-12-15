@@ -16,10 +16,10 @@ Uses `GITHUB_TOKEN` automatically.
 
 ## Permissions
 
-| Permission | Level |
-|---|---|
-| `contents` | `read` |
-| `packages` | `read` |
+| Permission      | Level   |
+| --------------- | ------- |
+| `contents`      | `read`  |
+| `packages`      | `read`  |
 | `pull-requests` | `write` |
 
 ## Requirements

@@ -34,7 +34,7 @@ This is a personal API token created under your Cloudflare user account (not an 
 | Account | Cloudflare R2: Edit      | Creates the R2 bucket                                |
 | Account | Account Settings: Read   | Required to look up permission group IDs at runtime  |
 
-Create it at [**Cloudflare Dashboard → My Profile → API Tokens → Create Token**](https://dash.cloudflare.com/profile/api-tokens). Call it `kad-platform-initial-resources`.  If a token of this name already exists, simply roll to a new one.
+Create it at [**Cloudflare Dashboard → My Profile → API Tokens → Create Token**](https://dash.cloudflare.com/profile/api-tokens). Call it `kad-platform-initial-resources`. If a token of this name already exists, simply roll to a new one.
 
 ### GitHub classic PAT
 

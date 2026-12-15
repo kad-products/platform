@@ -7,10 +7,12 @@ Three tools cover linting and formatting across repos. They have distinct, non-o
 [Biome](https://biomejs.dev/) handles linting and formatting for JavaScript and TypeScript files. It replaces both ESLint and Prettier for JS/TS — do not run Prettier on JS/TS files.
 
 **Scripts:**
+
 - `biome:check` — lint and format check (no writes)
 - `biome:fix` — auto-fix lint issues and reformat files
 
 **Config:** `biome.json` at the repo root. Key settings shared across repos:
+
 - Tabs for indentation, line width 130
 - Single quotes, semicolons, trailing commas
 - `noConsole: error` in production source (relaxed in test/script overrides)
@@ -25,6 +27,7 @@ Three tools cover linting and formatting across repos. They have distinct, non-o
 [Knip](https://knip.dev/) finds unused exports, dependencies, and files. It catches dead code that type checkers and linters miss.
 
 **Scripts:**
+
 - `knip:check` — report unused code
 - `knip:fix` — auto-remove fixable unused exports
 
@@ -37,6 +40,7 @@ Three tools cover linting and formatting across repos. They have distinct, non-o
 [Prettier](https://prettier.io/) is used only for files that Biome does not handle: `package.json` and CSS/Less files.
 
 **Scripts:**
+
 - `prettier:check` — format check
 - `prettier:fix` — reformat files
 

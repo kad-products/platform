@@ -1,3 +1,11 @@
+## [1.23.2](https://github.com/kad-products/platform/compare/v1.23.1...v1.23.2) (2026-12-15)
+
+### Bug Fixes
+
+* biome now does yaml and markdown ([ed3fbb6](https://github.com/kad-products/platform/commit/ed3fbb63a36b8af6f6c342ba01dd9acd8ce91f82))
+* give renovate job permissions ([c9001b4](https://github.com/kad-products/platform/commit/c9001b4654889aaa07e65b90dd3dc42804310d58))
+* upgrade biome ([867563f](https://github.com/kad-products/platform/commit/867563fdb7eab1d1559e7fc0c6b4cbb8e0ad1968))
+
 ## [1.23.1](https://github.com/kad-products/platform/compare/v1.23.0...v1.23.1) (2026-12-15)
 
 ### Bug Fixes

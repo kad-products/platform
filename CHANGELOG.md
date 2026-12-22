@@ -1,3 +1,9 @@
+## [1.24.0](https://github.com/kad-products/platform/compare/v1.23.2...v1.24.0) (2026-12-22)
+
+### Features
+
+* allow callers to use a custom image for test job ([12bad42](https://github.com/kad-products/platform/commit/12bad42fb09dbca5229d0ebc7a88e43b33f1c56e))
+
 ## [1.23.2](https://github.com/kad-products/platform/compare/v1.23.1...v1.23.2) (2026-12-15)
 
 ### Bug Fixes
